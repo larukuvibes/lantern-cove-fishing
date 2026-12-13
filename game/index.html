@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Lantern Cove — Festival Day Fishing</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0d0a24;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  #game {
+    display: block;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Cove fishing game"></canvas>
+<!-- Classic scripts in dependency order (not ES modules) so the game
+     plays straight from disk over file:// with no server. Each file
+     registers its public names on window.LanternCove. -->
+<script src="./src/config.js"></script>
+<script src="./src/random.js"></script>
+<script src="./src/species.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/scene.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/sound.js"></script>
+<script src="./src/shots.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
